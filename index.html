@@ -1,0 +1,456 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:Aptos;
+	panose-1:2 11 0 4 2 2 2 2 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoChpDefault
+	{font-size:12.0pt;
+	font-family:"Aptos",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;en&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;title&gt;For My Queen&lt;/title&gt;</p>
+
+<p class=MsoNormal>    &lt;style&gt;</p>
+
+<p class=MsoNormal>        @import
+url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;family=Poppins:wght@300;400&amp;display=swap');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        body, html {</p>
+
+<p class=MsoNormal>            margin: 0;</p>
+
+<p class=MsoNormal>            padding: 0;</p>
+
+<p class=MsoNormal>            height: 100%;</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            overflow: hidden;</p>
+
+<p class=MsoNormal>            font-family: 'Poppins', sans-serif;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Background with Image and Dark Overlay */</p>
+
+<p class=MsoNormal>        .bg-container {</p>
+
+<p class=MsoNormal>            position: fixed;</p>
+
+<p class=MsoNormal>            top: 0;</p>
+
+<p class=MsoNormal>            left: 0;</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 100%;</p>
+
+<p class=MsoNormal>            background: url('gf.jpg') no-repeat center
+center/cover;</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            z-index: -1;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .bg-overlay {</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            top: 0;</p>
+
+<p class=MsoNormal>            left: 0;</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            height: 100%;</p>
+
+<p class=MsoNormal>            background: rgba(0, 0, 0, 0.4); /* Adjust
+darkness here */</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Glowing Glass Card */</p>
+
+<p class=MsoNormal>        .card {</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>            background: rgba(255, 255, 255, 0.1);</p>
+
+<p class=MsoNormal>            backdrop-filter: blur(15px);</p>
+
+<p class=MsoNormal>            -webkit-backdrop-filter: blur(15px);</p>
+
+<p class=MsoNormal>            border: 1px solid rgba(255, 255, 255, 0.2);</p>
+
+<p class=MsoNormal>            padding: 50px 30px;</p>
+
+<p class=MsoNormal>            border-radius: 25px;</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            box-shadow: 0 0 30px rgba(255, 77, 109, 0.3);</p>
+
+<p class=MsoNormal>            max-width: 450px;</p>
+
+<p class=MsoNormal>            width: 85%;</p>
+
+<p class=MsoNormal>            z-index: 10;</p>
+
+<p class=MsoNormal>            animation: cardFloat 4s ease-in-out infinite;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        h1 {</p>
+
+<p class=MsoNormal>            font-family: 'Dancing Script', cursive;</p>
+
+<p class=MsoNormal>            font-size: 3.5rem;</p>
+
+<p class=MsoNormal>            color: #fff;</p>
+
+<p class=MsoNormal>            margin: 0 0 15px 0;</p>
+
+<p class=MsoNormal>            text-shadow: 0 0 15px rgba(255, 77, 109, 0.8);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .subtext {</p>
+
+<p class=MsoNormal>            color: #eee;</p>
+
+<p class=MsoNormal>            font-size: 1.1rem;</p>
+
+<p class=MsoNormal>            margin-bottom: 25px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Floating Animation for the Card */</p>
+
+<p class=MsoNormal>        @keyframes cardFloat {</p>
+
+<p class=MsoNormal>            0%, 100% { transform: translateY(0); }</p>
+
+<p class=MsoNormal>            50% { transform: translateY(-15px); }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Interactive Button */</p>
+
+<p class=MsoNormal>        .btn {</p>
+
+<p class=MsoNormal>            background: linear-gradient(45deg, #ff4d6d,
+#ff8fa3);</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            border: none;</p>
+
+<p class=MsoNormal>            padding: 15px 40px;</p>
+
+<p class=MsoNormal>            border-radius: 50px;</p>
+
+<p class=MsoNormal>            font-size: 1.2rem;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            transition: 0.4s;</p>
+
+<p class=MsoNormal>            box-shadow: 0 10px 20px rgba(255, 77, 109, 0.4);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .btn:hover {</p>
+
+<p class=MsoNormal>            transform: scale(1.1);</p>
+
+<p class=MsoNormal>            box-shadow: 0 0 25px #ff4d6d;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* The Secret Message Area */</p>
+
+<p class=MsoNormal>        .message-box {</p>
+
+<p class=MsoNormal>            display: none;</p>
+
+<p class=MsoNormal>            color: #fff;</p>
+
+<p class=MsoNormal>            margin-top: 20px;</p>
+
+<p class=MsoNormal>            animation: messageReveal 2s ease forwards;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .romantic-text {</p>
+
+<p class=MsoNormal>            font-size: 1.2rem;</p>
+
+<p class=MsoNormal>            line-height: 1.8;</p>
+
+<p class=MsoNormal>            font-style: italic;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .highlight {</p>
+
+<p class=MsoNormal>            display: block;</p>
+
+<p class=MsoNormal>            margin-top: 15px;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            color: #ffb1bf;</p>
+
+<p class=MsoNormal>            font-size: 1.3rem;</p>
+
+<p class=MsoNormal>            text-shadow: 0 0 5px rgba(255,255,255,0.5);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        @keyframes messageReveal {</p>
+
+<p class=MsoNormal>            from { opacity: 0; filter: blur(10px); }</p>
+
+<p class=MsoNormal>            to { opacity: 1; filter: blur(0); }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Heart Particles */</p>
+
+<p class=MsoNormal>        .heart {</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            color: #ff4d6d;</p>
+
+<p class=MsoNormal>            font-size: 20px;</p>
+
+<p class=MsoNormal>            pointer-events: none;</p>
+
+<p class=MsoNormal>            animation: heartMove 5s linear infinite;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        @keyframes heartMove {</p>
+
+<p class=MsoNormal>            0% { transform: translateY(100vh) scale(0);
+opacity: 1; }</p>
+
+<p class=MsoNormal>            100% { transform: translateY(-10vh) scale(1.5);
+opacity: 0; }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;bg-container&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;bg-overlay&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div id=&quot;heart-container&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;card&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h1&gt;Hey Gorgeous...&lt;/h1&gt;</p>
+
+<p class=MsoNormal>        &lt;p class=&quot;subtext&quot;
+id=&quot;intro&quot;&gt;I have something to tell you.&lt;/p&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;button class=&quot;btn&quot;
+id=&quot;openBtn&quot; onclick=&quot;reveal()&quot;&gt;Open My
+Heart&lt;/button&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;message&quot;
+class=&quot;message-box&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;p class=&quot;romantic-text&quot;&gt;</p>
+
+<p class=MsoNormal>                &quot;You aren’t just the girl of my dreams;
+you are a living, breathing work of art.&quot;</p>
+
+<p class=MsoNormal>            &lt;/p&gt;</p>
+
+<p class=MsoNormal>            &lt;span class=&quot;highlight&quot;&gt;</p>
+
+<p class=MsoNormal>                Your eyes are seducing, your vibe is
+incredibly attractive, and you are pure magic.</p>
+
+<p class=MsoNormal>            &lt;/span&gt;</p>
+
+<p class=MsoNormal>            &lt;p style=&quot;font-size: 2rem; margin-top:
+20px;&quot;&gt;<span style='font-family:"Segoe UI Emoji",sans-serif'>❤️</span>
+I Love You <span style='font-family:"Segoe UI Emoji",sans-serif'>❤️</span>&lt;/p&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;script&gt;</p>
+
+<p class=MsoNormal>        // Reveal Message</p>
+
+<p class=MsoNormal>        function reveal() {</p>
+
+<p class=MsoNormal>            document.getElementById('message').style.display
+= 'block';</p>
+
+<p class=MsoNormal>            document.getElementById('openBtn').style.display
+= 'none';</p>
+
+<p class=MsoNormal>            document.getElementById('intro').style.display =
+'none';</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Generate Floating Hearts</p>
+
+<p class=MsoNormal>        function createHeart() {</p>
+
+<p class=MsoNormal>            const heart = document.createElement('div');</p>
+
+<p class=MsoNormal>            heart.classList.add('heart');</p>
+
+<p class=MsoNormal>            heart.innerHTML = '<span style='font-family:
+"Segoe UI Emoji",sans-serif'>❤️</span>';</p>
+
+<p class=MsoNormal>            heart.style.left = Math.random() * 100 + 'vw';</p>
+
+<p class=MsoNormal>            heart.style.animationDuration = (Math.random() *
+3 + 2) + 's';</p>
+
+<p class=MsoNormal>            heart.style.opacity = Math.random();</p>
+
+<p class=MsoNormal>           
+document.getElementById('heart-container').appendChild(heart);</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            setTimeout(() =&gt; {</p>
+
+<p class=MsoNormal>                heart.remove();</p>
+
+<p class=MsoNormal>            }, 5000);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        setInterval(createHeart, 400);</p>
+
+<p class=MsoNormal>    &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+</div>
+
+</body>
+
+</html>
